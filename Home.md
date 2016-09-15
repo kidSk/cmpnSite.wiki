@@ -5,8 +5,4 @@
 
 ***
 
-
-
-Desenvolvido por: => [kidSk](www.facebook.com/kidsk.goncalves)
-
 ***
