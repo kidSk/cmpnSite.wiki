@@ -4,6 +4,14 @@
 ![](http://www.inforpress.publ.cv/images/2015/POLITICA/MUNICIPIOS/CAMARA-MUNICIPAL-pn.jpg)
 
 ***
+Instalação
+
+
+
+$ cd nombreRepositorio
+$ composer install
+Modificar o nome do arquivo .env.example. por .env e adicionar suas credências
+$ php artisan key:generate
 autoload error
 use 
 ## **composer update --no-scripts**
