@@ -12,7 +12,9 @@ Instalação
 2. $ composer install
 
 Modificar o nome do arquivo .env.example. por .env e adicionar suas credências
-$ php artisan key:generate
+3. $ php artisan key:generate
+
+
 autoload error
 use 
 ## **composer update --no-scripts**
