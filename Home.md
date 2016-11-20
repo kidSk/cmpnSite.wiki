@@ -4,7 +4,7 @@
 ![](http://www.inforpress.publ.cv/images/2015/POLITICA/MUNICIPIOS/CAMARA-MUNICIPAL-pn.jpg)
 
 ***
-Instalação
+Instalaçãohttps://github.com/kidSk/cmpnSite/wiki/_new
 
 
 
@@ -12,6 +12,7 @@ Instalação
 2. $ composer install
 
 Modificar o nome do arquivo .env.example. por .env e adicionar suas credências
+
 3. $ php artisan key:generate
 
 
