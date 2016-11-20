@@ -8,8 +8,9 @@ Instalação
 
 
 
-$ cd nombreRepositorio
-$ composer install
+1. $ cd nombreRepositorio
+2. $ composer install
+
 Modificar o nome do arquivo .env.example. por .env e adicionar suas credências
 $ php artisan key:generate
 autoload error
