@@ -8,7 +8,7 @@ Instalaçãohttps://github.com/kidSk/cmpnSite/wiki/_new
 
 
 
-1. $ cd nombreRepositorio
+1. $ cd nomeRepositorio
 2. $ composer install
 
 Modificar o nome do arquivo .env.example. por .env e adicionar suas credências
